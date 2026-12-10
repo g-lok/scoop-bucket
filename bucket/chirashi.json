@@ -1,13 +1,13 @@
 {
-  "version": "1.8.1",
+  "version": "1.9.0",
   "description": "Cross-format sliced instrument converter for hardware samplers and DAWs",
   "homepage": "https://github.com/g-lok/chirashi",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/g-lok/chirashi/releases/download/v1.8.1/chirashi-v1.8.1-windows-amd64.zip",
-      "hash": "aa1894523db004737759af3c4869e5a1b055bde2a42333899ae75ef1ff189eb2",
-      "extract_dir": "chirashi-v1.8.1-windows-amd64"
+      "url": "https://github.com/g-lok/chirashi/releases/download/v1.9.0/chirashi-v1.9.0-windows-amd64.zip",
+      "hash": "1d2892494e304f13b8b55399a38b69ea43a2ccdd6c7f18229a9270913f53d728",
+      "extract_dir": "chirashi-v1.9.0-windows-amd64"
     }
   },
   "bin": "chirashi.exe",
